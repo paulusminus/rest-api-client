@@ -15,4 +15,4 @@ serde = { version = "1", features = ["derive"] }
 [dev-dependencies]
 json-placeholder-data = { version = "0.2", path = "../json-placeholder-data/" }
 tokio = { version = "1", features = ["rt", "macros"] }
-tokio-test = "0.4.3"
+tokio-test = "0.4.6"

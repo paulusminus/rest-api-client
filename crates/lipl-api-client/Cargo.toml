@@ -9,4 +9,4 @@ rest-json-client = { version = "0.2", path = "../rest-json-client/" }
 futures-util = "0.3"
 
 [dev-dependencies]
-tokio = { version = "1.23", features = ["rt", "macros"] }
+tokio = { version = "1.54", features = ["rt", "macros"] }
